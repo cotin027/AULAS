@@ -1,0 +1,26 @@
+cabeca{
+    background-color: lightgray;
+    text-align: center;
+    padding: 30px;
+    text-align: center;
+}
+
+.vermelho{
+    background-color: red;
+    padding: 20px;
+    text-align: center;
+}
+
+.texto{
+    background-color: green;
+    margin: 20px;
+    padding: 15px;
+    text-align: center;
+}
+
+.parte-cinza{
+    background-color: lightgray;
+    text-align: center;
+    padding: 20px;
+    text-align: center;
+}

@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>formularios</title>
+</head>
+<body>
+    <h1>formularios - tipos de imput</h1>
+<!-- form = Tag que engloba os campos do formulário -->
+<!-- action = para onde vai as informações preenchidas -->
+<!-- method = forma de como as informações serão enviadas -->
+    <form action="" method=""> 
+
+        <!-- fieldset - segmenta o formulário em áreas -->
+        <fieldset>
+
+            <legend> dados de login</legend>
+       <!-- Forma 1 - label depois input -->
+        <!-- label = texto pra guiar o input -->
+        <!-- for = diz pra qual input ele vai servir -->
+        <label for="caixa-nome">nome:</label >
+
+        <!-- id = identificação única daquele elemento -->
+        <!-- name = usado para identificar o input quando enviar os dados -->
+        <!-- placeholder = dica de preenchimento dentro do input -->
+         <input 
+         type="text" 
+         id="caixa-nome" 
+         name="caixa-nome"  
+         placeholder=" digite o seu nome completo"
+         required
+         />
+         <!--- forma 2 - input dentro do label --> 
+         
+        <br />
+        <br />
+         <label>  
+            email:
+            <input 
+            type="email" 
+            id="caixa-email" 
+            name="caixa-email"placeholder=" 
+            email@email.com.br"
+            />
+         </label>
+         
+        <br />
+        <br />
+
+        <label for="caixa-senha">senha:</label>
+        <input 
+        type="password" 
+        name="caixa-senha" 
+        id="caixa-senha" 
+        placeholder="digite uma senha"
+        />
+          <br />
+        <br />
+
+        <!-- caixinha botão -->
+
+        <input
+         type="submit" 
+        name="botao-login" 
+        id="botao-login"
+         value="login" 
+        />
+        </fieldset>
+        <label for="inpu-data"> data </label>
+        <input 
+        type="date" 
+        name="inpu-data" 
+        id="inpu-data"
+        />
+
+        <input 
+        type="datetime-local" 
+        name="" 
+        id="" 
+        />   
+        <h2> telefone </h2>
+        <!--telefone-->
+        
+        <input 
+        type="tel" 
+        pattern="[0-9]{3}--[0-9]{5}--[0-9]{4}" 
+        placeholder="(021) 99999-9999"
+        />
+     =
+
+        <h2>numeros</h2>
+        <input 
+        type="number" 
+        name="" 
+        id="" 
+        min="-50" 
+        max="100" 
+        value="7">
+         <br><br>
+
+        <label for=""> barra top:</label>
+        0
+        <input type="range" min="0" max="100" value="20" step="20">
+        100
+
+        <h2>caixa  de texto grande</h2>
+        <textarea name="" id=""" placeholder="biografia...">
+        </textarea>
+
+        <h2>seletor  de cor</h2>
+        <input type="color">
+
+        <h3>seleção</h3>
+
+        <label for=""> selecione seu curso</label>
+        <br>
+        <input type="radio" name="curso-escolhido " value="T.I"> T.I
+        <input type="radio" name="curso-escolhido" value="jogos"> jogos
+        <input type="radio" name="curso-escolhido" value="desing"> desing
+         <br> <br>
+
+         <label for=""> escolha quais redes você utiliza</label>
+         <input type="checkbox" name="rede1" value="tt">tiktok
+         <input type="checkbox" name="rede2" value="zap">zap
+         <input type="checkbox" name="rede3" value="uoi">uoi
+
+         <label for="">selecione a sua cidade</label>
+         <select name="cidade" id="caixa-cidade"
+         <option value=" >">rio de janeiro</option>
+         <option value=" >">toquio</option>
+         <option value=" >">BC</option>
+         <option value=" >">io de janeiro</option>
+         
+         <optgroup name="es" value="es" label="=espirito santo">
+         <option value="cari">cariacica</option>
+        <option value="cara">carapina</option>
+        <option value="laj">laranjeira</option>
+         
+        </optgroup>
+
+        <input type="reset" value="reset"
+
+
+        
+
+    </form>   
+</body>
+</html>
